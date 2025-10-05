@@ -1,0 +1,12 @@
+import React from "react";
+export const Sidebar = ({ children, className = "" }) => <aside className={className}>{children}</aside>;
+export const SidebarContent = ({ children, className = "" }) => <div className={className}>{children}</div>;
+export const SidebarGroup = ({ children }) => <div>{children}</div>;
+export const SidebarGroupContent = ({ children }) => <div>{children}</div>;
+export const SidebarMenu = ({ children }) => <nav>{children}</nav>;
+export const SidebarMenuButton = ({ children, asChild, className="", ...props }) => <div className={className} {...props}>{children}</div>;
+export const SidebarMenuItem = ({ children }) => <div>{children}</div>;
+export const SidebarHeader = ({ children, className = "" }) => <header className={className}>{children}</header>;
+export const SidebarFooter = ({ children, className = "" }) => <footer className={className}>{children}</footer>;
+export const SidebarProvider = ({ children }) => <div>{children}</div>;
+export const SidebarTrigger = ({ children }) => <div>{children}</div>;
